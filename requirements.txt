@@ -1,4 +1,4 @@
-cat > requirements.txt << 'EOF'
+
 numpy>=1.21.0
 librosa>=0.10.0
 scikit-learn>=1.0.0
